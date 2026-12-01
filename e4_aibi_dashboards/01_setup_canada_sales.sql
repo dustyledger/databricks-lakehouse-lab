@@ -1,0 +1,1 @@
+-- E4 Task 1: load Canada Sales CSVs from volume into Delta tables (workspace.aibi_lab)
